@@ -17,21 +17,27 @@
     <link rel="icon" href="favicon.ico">
     <link rel="manifest" href="site.webmanifest">
     <link rel="canonical" href="https://usman444793.github.io/personal-portfolio/" />
+    <link rel="preload" as="image" href="Usman.webp" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+    </noscript>
     <link href="style.css" rel="stylesheet">
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-CTVTMXRZ3H"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
 </head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=G-CTVTMXRZ3H"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-</script>
 <body>
     <!-- Reusable Crisp 8-Bar IBM Vector Symbol (inherits currentColor on hover & marquee) -->
     <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true" focusable="false">
@@ -152,9 +158,11 @@
         </div>
     </div>
 
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <nav id="navbar">
+    <nav id="navbar" aria-label="Primary navigation">
         <a href="#hero" class="logo-link">
             <img src="logo.webp" alt="Usman Amjad Logo" class="logo" width="170" height="55">
         </a>
@@ -165,14 +173,14 @@
             <a href="#certificates">Certificates</a>
             <a href="#contact" class="nav-contact-pill">Contact Me</a>
         </div>
-        <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+        <button type="button" class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
             <span></span>
             <span></span>
             <span></span>
         </button>
     </nav>
 
-    <main>
+    <main id="main-content">
         <section id="hero">
             <div class="left">
                 <span class="hero-badge"><span class="status-dot"></span> Available for Internships &amp; Projects</span>
@@ -189,10 +197,11 @@
                     <a href="#contact" class="hero-btn secondary-btn magnetic-btn">Let's Talk</a>
                 </div>
                 <div class="social-icons">
-                    <a href="mailto:ua655128@gmail.com" class="magnetic-btn" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-                    <a href="https://api.whatsapp.com/send/?phone=923297825455&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" class="magnetic-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-                    <a href="https://github.com/Usman444793" target="_blank" rel="noopener noreferrer" class="magnetic-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/usman-amjad-46aa66329" target="_blank" rel="noopener noreferrer" class="magnetic-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:ua655128@gmail.com" class="magnetic-btn" aria-label="Email Usman Amjad" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://api.whatsapp.com/send/?phone=923297825455&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" class="magnetic-btn" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://github.com/Usman444793" target="_blank" rel="noopener noreferrer" class="magnetic-btn" aria-label="GitHub Profile" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/usman-amjad-46aa66329" target="_blank" rel="noopener noreferrer" class="magnetic-btn" aria-label="LinkedIn Profile" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="Muhammad Usman Amjad - .NET Full-Stack Developer Resume.pdf" download class="magnetic-btn" aria-label="Download Resume PDF" title="Download Resume"><i class="fa-solid fa-file-arrow-down"></i></a>
                 </div>
             </div>
             <div class="right">
@@ -333,114 +342,114 @@
                         <div class="chip-head">
                             <i class="devicon-csharp-plain"></i>
                             <span class="chip-name">C#</span>
-                            <span class="chip-level">88%</span>
+                            <span class="chip-level">Core</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • Enterprise Logic, LINQ &amp; OOP Design</p>
-                            <div class="chip-bar"><span style="--chip-fill: 88%"></span></div>
+                            <p class="chip-desc">Enterprise Logic, LINQ, Async Patterns &amp; Clean OOP Architecture</p>
+                            <div class="chip-tags"><span>LINQ</span><span>Clean OOP</span></div>
                         </div>
                     </div>
                     <div class="hero-chip chip-2" data-depth="-20" data-branch-index="1" role="listitem" tabindex="0">
                         <div class="chip-head">
                             <i class="fa-brands fa-microsoft"></i>
                             <span class="chip-name">.NET &amp; Blazor</span>
-                            <span class="chip-level">86%</span>
+                            <span class="chip-level">Shipped</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • ASP.NET Core, Blazor &amp; REST APIs</p>
-                            <div class="chip-bar"><span style="--chip-fill: 86%"></span></div>
+                            <p class="chip-desc">Production ASP.NET Core APIs, Blazor Server &amp; WebAssembly</p>
+                            <div class="chip-tags"><span>Blazor</span><span>REST APIs</span></div>
                         </div>
                     </div>
                     <div class="hero-chip chip-3" data-depth="22" data-branch-index="2" role="listitem" tabindex="0">
                         <div class="chip-head">
                             <i class="fa-solid fa-database"></i>
                             <span class="chip-name">SQL &amp; Redis</span>
-                            <span class="chip-level">90%</span>
+                            <span class="chip-level">Data</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • MS SQL, MySQL &amp; Redis Caching</p>
-                            <div class="chip-bar"><span style="--chip-fill: 90%"></span></div>
+                            <p class="chip-desc">MS SQL, PostgreSQL Schema Modeling &amp; Redis Caching</p>
+                            <div class="chip-tags"><span>PostgreSQL</span><span>Redis</span></div>
                         </div>
                     </div>
                     <div class="hero-chip chip-4" data-depth="-18" data-branch-index="3" role="listitem" tabindex="0">
                         <div class="chip-head">
                             <i class="devicon-cplusplus-plain"></i>
                             <span class="chip-name">C++</span>
-                            <span class="chip-level">85%</span>
+                            <span class="chip-level">Systems</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • High-Performance OOP &amp; Pointers</p>
-                            <div class="chip-bar"><span style="--chip-fill: 85%"></span></div>
+                            <p class="chip-desc">High-Performance OOP, Pointers &amp; Memory Management</p>
+                            <div class="chip-tags"><span>STL</span><span>Memory</span></div>
                         </div>
                     </div>
                     <div class="hero-chip chip-5" data-depth="20" data-branch-index="4" role="listitem" tabindex="0">
                         <div class="chip-head">
                             <i class="fa-brands fa-docker"></i>
                             <span class="chip-name">Docker &amp; Linux</span>
-                            <span class="chip-level">86%</span>
+                            <span class="chip-level">DevOps</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • Containers &amp; Linux Shell Scripting</p>
-                            <div class="chip-bar"><span style="--chip-fill: 86%"></span></div>
+                            <p class="chip-desc">Multi-Stage Containers, Compose &amp; Bash Shell Automation</p>
+                            <div class="chip-tags"><span>Containers</span><span>Bash</span></div>
                         </div>
                     </div>
                     <div class="hero-chip chip-6" data-depth="-24" data-branch-index="5" role="listitem" tabindex="0">
                         <div class="chip-head">
                             <i class="fa-brands fa-python"></i>
                             <span class="chip-name">Python</span>
-                            <span class="chip-level">90%</span>
+                            <span class="chip-level">Applied</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • Automation, NumPy &amp; Pandas</p>
-                            <div class="chip-bar"><span style="--chip-fill: 90%"></span></div>
+                            <p class="chip-desc">Automation Scripts, NumPy, Pandas &amp; Data Pipelines</p>
+                            <div class="chip-tags"><span>Pandas</span><span>Automation</span></div>
                         </div>
                     </div>
                     <div class="hero-chip chip-7" data-depth="22" data-branch-index="6" role="listitem" tabindex="0">
                         <div class="chip-head">
                             <i class="fa-solid fa-brain"></i>
                             <span class="chip-name">AI, GenAI &amp; RAG</span>
-                            <span class="chip-level">85%</span>
+                            <span class="chip-level">GenAI</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • Machine Learning, LLMs &amp; Basic RAG</p>
-                            <div class="chip-bar"><span style="--chip-fill: 85%"></span></div>
+                            <p class="chip-desc">Scikit-Learn ML Models, LLM Pipelines &amp; Retrieval-Augmented Generation</p>
+                            <div class="chip-tags"><span>LLMs</span><span>RAG</span></div>
                         </div>
                     </div>
                     <div class="hero-chip chip-8" data-depth="-20" data-branch-index="7" role="listitem" tabindex="0">
                         <div class="chip-head">
                             <i class="fa-solid fa-fire"></i>
                             <span class="chip-name">Flask</span>
-                            <span class="chip-level">85%</span>
+                            <span class="chip-level">APIs</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • Rapid Python Microservices &amp; APIs</p>
-                            <div class="chip-bar"><span style="--chip-fill: 85%"></span></div>
+                            <p class="chip-desc">Lightweight Python Microservices &amp; Model Inference APIs</p>
+                            <div class="chip-tags"><span>REST</span><span>ML Serving</span></div>
                         </div>
                     </div>
                     <div class="hero-chip chip-9" data-depth="24" data-branch-index="8" role="listitem" tabindex="0">
                         <div class="chip-head">
                             <i class="fa-brands fa-node-js"></i>
                             <span class="chip-name">JS &amp; Node.js</span>
-                            <span class="chip-level">85%</span>
+                            <span class="chip-level">Full-Stack</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • ES6+ Frontend &amp; Node.js Backends</p>
-                            <div class="chip-bar"><span style="--chip-fill: 85%"></span></div>
+                            <p class="chip-desc">Modern ES6+ Frontend Interactivity &amp; Async Node.js Backends</p>
+                            <div class="chip-tags"><span>ES6+</span><span>Node.js</span></div>
                         </div>
                     </div>
                     <div class="hero-chip chip-10" data-depth="-22" data-branch-index="9" role="listitem" tabindex="0">
                         <div class="chip-head">
                             <i class="fa-brands fa-html5"></i>
                             <span class="chip-name">HTML5 &amp; CSS3</span>
-                            <span class="chip-level">95%</span>
+                            <span class="chip-level">UI Craft</span>
                         </div>
                         <div class="chip-detail">
-                            <p class="chip-desc">Completed • Semantic UI, Grid &amp; 3D Motion</p>
-                            <div class="chip-bar"><span style="--chip-fill: 95%"></span></div>
+                            <p class="chip-desc">Semantic Accessibility, Responsive Grid &amp; GPU-Smooth Motion</p>
+                            <div class="chip-tags"><span>A11y</span><span>Motion</span></div>
                         </div>
                     </div>
                 </div>
-                <img src="Usman.webp" alt="Usman Amjad portrait" width="650" height="800" fetchpriority="high">
+                <img src="Usman.webp" alt="Usman Amjad portrait" width="650" height="800" fetchpriority="high" decoding="async">
             </div>
         </section>
 
@@ -534,23 +543,23 @@
             <div class="stats-grid about-stats-ribbon">
                 <div class="stat-item">
                     <i class="fa-solid fa-rocket stat-icon" aria-hidden="true"></i>
-                    <div class="stat-value"><span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span></div>
-                    <span class="stat-label">Projects Built &amp; Shipped</span>
+                    <div class="stat-value"><span class="stat-number" data-stat="live-projects" data-target="3">3</span></div>
+                    <span class="stat-label">Live Projects Shipped</span>
                 </div>
                 <div class="stat-item">
                     <i class="fa-solid fa-award stat-icon" aria-hidden="true"></i>
-                    <div class="stat-value"><span class="stat-number" data-target="11">0</span><span class="stat-plus">+</span></div>
-                    <span class="stat-label">Global Certifications</span>
+                    <div class="stat-value"><span class="stat-number" data-stat="certifications" data-target="11">11</span></div>
+                    <span class="stat-label">Verified Certifications</span>
                 </div>
                 <div class="stat-item">
                     <i class="fa-solid fa-microchip stat-icon" aria-hidden="true"></i>
-                    <div class="stat-value"><span class="stat-number" data-target="18">0</span><span class="stat-plus">+</span></div>
+                    <div class="stat-value"><span class="stat-number" data-stat="skills" data-target="18">18</span></div>
                     <span class="stat-label">Core &amp; Emerging Tech</span>
                 </div>
                 <div class="stat-item">
                     <i class="fa-solid fa-shield-halved stat-icon" aria-hidden="true"></i>
-                    <div class="stat-value"><span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span></div>
-                    <span class="stat-label">Commitment to Quality</span>
+                    <div class="stat-value"><span class="stat-number" data-target="100">100</span><span class="stat-plus">%</span></div>
+                    <span class="stat-label">Production Mindset</span>
                 </div>
             </div>
         </section>
@@ -560,7 +569,7 @@
                 <div class="marquee-group">
                     <span class="marquee-item">Quantum Count</span><span class="marquee-sep">✦</span>
                     <span class="marquee-item">Clippy</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Hex Shield LMS</span><span class="marquee-sep">✦</span>
+                    <span class="marquee-item">HexShield LMS</span><span class="marquee-sep">✦</span>
                     <span class="marquee-item">TaskFlow Workspace</span><span class="marquee-sep">✦</span>
                     <span class="marquee-item">AI Emotion Recognition</span><span class="marquee-sep">✦</span>
                     <span class="marquee-item">Financial Fraud Shield</span><span class="marquee-sep">✦</span>
@@ -573,7 +582,7 @@
                 <div class="marquee-group">
                     <span class="marquee-item">Quantum Count</span><span class="marquee-sep">✦</span>
                     <span class="marquee-item">Clippy</span><span class="marquee-sep">✦</span>
-                    <span class="marquee-item">Hex Shield LMS</span><span class="marquee-sep">✦</span>
+                    <span class="marquee-item">HexShield LMS</span><span class="marquee-sep">✦</span>
                     <span class="marquee-item">TaskFlow Workspace</span><span class="marquee-sep">✦</span>
                     <span class="marquee-item">AI Emotion Recognition</span><span class="marquee-sep">✦</span>
                     <span class="marquee-item">Financial Fraud Shield</span><span class="marquee-sep">✦</span>
@@ -593,158 +602,211 @@
             </div>
 
             <div class="filter-bar" role="tablist" aria-label="Filter projects by technology">
-                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Work <span class="filter-count">10</span></button>
-                <button class="filter-btn" data-filter="csharp" role="tab" aria-selected="false">.NET &amp; C# <span class="filter-count">5</span></button>
-                <button class="filter-btn" data-filter="python" role="tab" aria-selected="false">AI &amp; Machine Learning <span class="filter-count">4</span></button>
-                <button class="filter-btn" data-filter="flask" role="tab" aria-selected="false">Flask &amp; Web <span class="filter-count">2</span></button>
+                <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Work <span class="filter-count">11</span></button>
+                <button type="button" class="filter-btn" data-filter="csharp" role="tab" aria-selected="false">.NET &amp; C# <span class="filter-count">5</span></button>
+                <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false">AI &amp; Machine Learning <span class="filter-count">4</span></button>
+                <button type="button" class="filter-btn" data-filter="flask" role="tab" aria-selected="false">Flask &amp; Web <span class="filter-count">2</span></button>
+            </div>
+            <p id="filter-status" class="sr-only" aria-live="polite">Showing all 11 projects</p>
+
+            <div class="project-group" data-group="live">
+                <div class="project-group-header">
+                    <span class="project-group-label"><span class="live-dot" aria-hidden="true"></span> Live Production Systems</span>
+                    <span class="project-group-note">Deployed Flagship Applications</span>
+                </div>
+                <div class="project-container live-grid skewer">
+                    <article class="project-card fade-up csharp spin-border has-preview" data-category="csharp" data-project="quantum-count">
+                        <div class="project-preview-frame" data-open-case="quantum-count" role="button" tabindex="0" aria-label="Inspect Quantum Count case study">
+                            <img src="Quantum Count.webp" alt="Quantum Count enterprise inventory management dashboard screenshot" width="1440" height="900" loading="lazy" decoding="async">
+                            <span class="preview-hover-pill"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> View Case Study</span>
+                        </div>
+                        <div class="project-live-body">
+                            <div class="project-badge"><span class="live-dot" aria-hidden="true"></span>Live Production</div>
+                            <h3>Quantum Count — Enterprise Inventory Engine</h3>
+                            <p>Full-scale enterprise inventory platform engineered with Blazor Interactive Server, ASP.NET Core, and MS SQL Server for real-time stock tracking, low-stock alerts, and equipment analytics.</p>
+                            <div class="tech">
+                                <span>Blazor</span>
+                                <span>ASP.NET Core</span>
+                                <span>MS SQL Server</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://quantumcount.runasp.net/" target="_blank" rel="noopener noreferrer" class="live-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+                                <a href="https://github.com/Usman444793/Quantum_Count" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source</a>
+                                <button type="button" class="case-study-btn" data-open-case="quantum-count"><i class="fa-solid fa-diagram-project"></i> Case Study</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card fade-up csharp spin-border has-preview" data-category="csharp" data-project="clippy">
+                        <div class="project-preview-frame" data-open-case="clippy" role="button" tabindex="0" aria-label="Inspect Clippy case study">
+                            <img src="clippy.webp" alt="Clippy enterprise URL shortener and analytics interface screenshot" width="1440" height="900" loading="lazy" decoding="async">
+                            <span class="preview-hover-pill"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> View Case Study</span>
+                        </div>
+                        <div class="project-live-body">
+                            <div class="project-badge"><span class="live-dot" aria-hidden="true"></span>Live Production</div>
+                            <h3>Clippy — Enterprise URL Shortener &amp; Analytics</h3>
+                            <p>High-throughput URL shortening platform built with Blazor Interactive Server, ASP.NET Core, and PostgreSQL featuring sub-millisecond L1 caching, SSRF safety checks, and SVG QR generation.</p>
+                            <div class="tech">
+                                <span>Blazor</span>
+                                <span>ASP.NET Core</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://clippy.runasp.net" target="_blank" rel="noopener noreferrer" class="live-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+                                <a href="https://github.com/Usman444793/Clippy" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source</a>
+                                <button type="button" class="case-study-btn" data-open-case="clippy"><i class="fa-solid fa-diagram-project"></i> Case Study</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card fade-up csharp spin-border has-preview" data-category="csharp" data-project="hexshield">
+                        <div class="project-preview-frame" data-open-case="hexshield" role="button" tabindex="0" aria-label="Inspect HexShield case study">
+                            <img src="hexshield.webp" alt="HexShield multi-tenant LMS admin command center screenshot" width="1440" height="900" loading="lazy" decoding="async">
+                            <span class="preview-hover-pill"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> View Case Study</span>
+                        </div>
+                        <div class="project-live-body">
+                            <div class="project-badge"><span class="live-dot" aria-hidden="true"></span>Live Production</div>
+                            <h3>HexShield — Multi-Tenant LMS Platform</h3>
+                            <p>Enterprise Learning Management System built with Blazor WebAssembly, ASP.NET Core, and MS SQL Server delivering zero-trust tenant isolation, role-based access control, and JWT token rotation.</p>
+                            <div class="tech">
+                                <span>Blazor WASM</span>
+                                <span>ASP.NET Core</span>
+                                <span>MS SQL Server</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://hexshield.runasp.net" target="_blank" rel="noopener noreferrer" class="live-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
+                                <a href="https://github.com/Usman444793/HexShield" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source</a>
+                                <button type="button" class="case-study-btn" data-open-case="hexshield"><i class="fa-solid fa-diagram-project"></i> Case Study</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
 
-            <div class="project-container skewer">
-                <div class="project-card fade-up csharp spin-border" data-category="csharp">
-                    <div class="project-badge"><span class="live-dot" aria-hidden="true"></span>Live Production</div>
-                    <h3>Quantum Count — Enterprise Inventory Engine</h3>
-                    <p>Full-scale enterprise inventory platform engineered with Blazor Interactive Server, ASP.NET Core backend, and MS SQL Server for real-time stock tracking and analytics.</p>
-                    <div class="tech">
-                        <span>Blazor</span>
-                        <span>ASP.NET Core</span>
-                        <span>MS SQL Server</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/Quantum_Count" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source Code</a>
-                        <a href="https://quantumcount.runasp.net/" target="_blank" rel="noopener noreferrer" class="live-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
-                    </div>
+            <div class="project-group" data-group="repos">
+                <div class="project-group-header">
+                    <span class="project-group-label"><i class="fa-brands fa-github" aria-hidden="true"></i> Engineering &amp; ML Repositories</span>
+                    <span class="project-group-note">Source-Available Systems &amp; Models</span>
                 </div>
-                <div class="project-card fade-up csharp spin-border" data-category="csharp">
-                    <div class="project-badge"><span class="live-dot" aria-hidden="true"></span>Live Production</div>
-                    <h3>Clippy — Enterprise Url Shortener Engine</h3>
-                    <p>Full-scale enterprise Url Shortener platform engineered with Blazor Interactive Server, ASP.NET Core backend, and Postgre SQL Server for Shortening Url and Click Analytics .</p>
-                    <div class="tech">
-                        <span>Blazor</span>
-                        <span>ASP.NET Core</span>
-                        <span>Postgre SQL</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/Clippy" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source Code</a>
-                        <a href="https://clippy.runasp.net" target="_blank" rel="noopener noreferrer" class="live-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
-                    </div>
-                </div>
-                <div class="project-card fade-up csharp spin-border" data-category="csharp">
-                    <div class="project-badge"><span class="live-dot" aria-hidden="true"></span>Live Production</div>
-                    <h3>Hex Shield - Multi Tenant LMS System</h3>
-                    <p>Full-scale Enterprise Learning Management System made with Blazor WebAssembly,ASP.NET Core Backend and MS SQL Server for making real-time Multi-tenant LMS with Role Based Access.</p>
-                    <div class="tech">
-                        <span>Blazor</span>
-                        <span>ASP.NET Core</span>
-                        <span>MS SQL Server</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/HexShield" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source Code</a>
-                        <a href="https://hexshield.runasp.net" target="_blank" rel="noopener noreferrer" class="live-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live App</a>
-                    </div>
-                </div>
-                <div class="project-card fade-up csharp" data-category="csharp">
-                    <h3>TaskFlow — Modern Blazor Workspace</h3>
-                    <p>Streamlined task orchestration web app featuring secure user registration, real-time task workflows, and status tracking built on the .NET Blazor framework.</p>
-                    <div class="tech">
-                        <span>C#</span>
-                        <span>Blazor</span>
-                        <span>.NET</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/TaskFlow" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
-                    </div>
-                </div>
+                <div class="project-container repo-grid skewer">
+                    <article class="project-card fade-up csharp repo-card" data-category="csharp" data-project="taskflow">
+                        <div class="project-repo-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository • .NET &amp; Blazor</div>
+                        <h3>TaskFlow — Modern Blazor Workspace</h3>
+                        <p>Streamlined task orchestration web app featuring secure user registration, real-time task workflows, and status tracking built on the .NET Blazor framework.</p>
+                        <div class="tech">
+                            <span>C#</span>
+                            <span>Blazor</span>
+                            <span>.NET</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Usman444793/TaskFlow" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
+                            <button type="button" class="case-study-btn" data-open-case="taskflow"><i class="fa-solid fa-diagram-project"></i> Architecture</button>
+                        </div>
+                    </article>
 
-                <div class="project-card fade-up python" data-category="python">
-                    <h3>AI Emotion Recognition Engine</h3>
-                    <p>Intelligent web application leveraging computer vision and deep learning in Python &amp; Flask to detect and classify human emotions in real time.</p>
-                    <div class="tech">
-                        <span>Python</span>
-                        <span>Flask</span>
-                        <span>AI / Computer Vision</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/Emotion-detector" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
-                    </div>
-                </div>
+                    <article class="project-card fade-up python repo-card" data-category="python" data-project="emotion-detector">
+                        <div class="project-repo-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository • AI &amp; Vision</div>
+                        <h3>AI Emotion Recognition Engine</h3>
+                        <p>Intelligent web application leveraging computer vision and deep learning in Python &amp; Flask to detect and classify human emotions in real time.</p>
+                        <div class="tech">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>AI / Computer Vision</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Usman444793/Emotion-detector" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
+                            <button type="button" class="case-study-btn" data-open-case="emotion-detector"><i class="fa-solid fa-diagram-project"></i> Architecture</button>
+                        </div>
+                    </article>
 
-                <div class="project-card fade-up python" data-category="python">
-                    <h3>Financial Fraud Shield — ML Detector</h3>
-                    <p>Machine learning classification pipeline built with Scikit-learn, Pandas, and Matplotlib to identify anomalous credit card transactions with high precision.</p>
-                    <div class="tech">
-                        <span>Python</span>
-                        <span>Scikit-Learn</span>
-                        <span>Data Science</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/Credit-card-fraud-detection" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
-                    </div>
-                </div>
+                    <article class="project-card fade-up python repo-card" data-category="python" data-project="fraud-shield">
+                        <div class="project-repo-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository • ML Pipeline</div>
+                        <h3>Financial Fraud Shield — ML Detector</h3>
+                        <p>Machine learning classification pipeline built with Scikit-learn, Pandas, and Matplotlib to identify anomalous credit card transactions with high precision.</p>
+                        <div class="tech">
+                            <span>Python</span>
+                            <span>Scikit-Learn</span>
+                            <span>Data Science</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Usman444793/Credit-card-fraud-detection" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
+                            <button type="button" class="case-study-btn" data-open-case="fraud-shield"><i class="fa-solid fa-diagram-project"></i> Architecture</button>
+                        </div>
+                    </article>
 
-                <div class="project-card fade-up flask" data-category="flask">
-                    <h3>Full-Stack Flask CRUD Platform</h3>
-                    <p>End-to-end data management web application delivering fast, responsive Create, Read, Update, and Delete workflows with clean RESTful routing.</p>
-                    <div class="tech">
-                        <span>Flask</span>
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>JavaScript</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/CRUD-App" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
-                    </div>
-                </div>
+                    <article class="project-card fade-up flask repo-card" data-category="flask" data-project="flask-crud">
+                        <div class="project-repo-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository • Flask Web</div>
+                        <h3>Full-Stack Flask CRUD Platform</h3>
+                        <p>End-to-end data management web application delivering fast, responsive Create, Read, Update, and Delete workflows with clean RESTful routing.</p>
+                        <div class="tech">
+                            <span>Flask</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Usman444793/CRUD-App" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
+                            <button type="button" class="case-study-btn" data-open-case="flask-crud"><i class="fa-solid fa-diagram-project"></i> Architecture</button>
+                        </div>
+                    </article>
 
-                <div class="project-card fade-up csharp" data-category="csharp">
-                    <h3>Smart Library Management System</h3>
-                    <p>Object-oriented C# &amp; .NET system designed to automate book cataloging, student borrowing records, and inventory lookups with zero friction.</p>
-                    <div class="tech">
-                        <span>C#</span>
-                        <span>.NET</span>
-                        <span>OOP</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/Library-Management-System" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
-                    </div>
-                </div>
+                    <article class="project-card fade-up csharp repo-card" data-category="csharp" data-project="library-system">
+                        <div class="project-repo-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository • C# &amp; .NET</div>
+                        <h3>Smart Library Management System</h3>
+                        <p>Object-oriented C# &amp; .NET system designed to automate book cataloging, student borrowing records, and inventory lookups with zero friction.</p>
+                        <div class="tech">
+                            <span>C#</span>
+                            <span>.NET</span>
+                            <span>OOP</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Usman444793/Library-Management-System" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
+                            <button type="button" class="case-study-btn" data-open-case="library-system"><i class="fa-solid fa-diagram-project"></i> Architecture</button>
+                        </div>
+                    </article>
 
-                <div class="project-card fade-up python" data-category="python">
-                    <h3>Atmospheric Rain Forecasting Model</h3>
-                    <p>Predictive meteorology model trained on historical weather datasets using Pandas, Scikit-learn, and Matplotlib to forecast rainfall probability.</p>
-                    <div class="tech">
-                        <span>Python</span>
-                        <span>Machine Learning</span>
-                        <span>Pandas</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/Rain_Predictor" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
-                    </div>
-                </div>
+                    <article class="project-card fade-up python repo-card" data-category="python" data-project="rain-predictor">
+                        <div class="project-repo-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository • Predictive ML</div>
+                        <h3>Atmospheric Rain Forecasting Model</h3>
+                        <p>Predictive meteorology model trained on historical weather datasets using Pandas, Scikit-learn, and Matplotlib to forecast rainfall probability.</p>
+                        <div class="tech">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                            <span>Pandas</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Usman444793/Rain_Predictor" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
+                            <button type="button" class="case-study-btn" data-open-case="rain-predictor"><i class="fa-solid fa-diagram-project"></i> Architecture</button>
+                        </div>
+                    </article>
 
-                <div class="project-card fade-up python" data-category="python">
-                    <h3>Titanic Survival Analytics Engine</h3>
-                    <p>Supervised learning pipeline applying feature engineering, statistical modeling, and visual analytics to predict passenger survival outcomes.</p>
-                    <div class="tech">
-                        <span>Python</span>
-                        <span>Machine Learning</span>
-                        <span>Matplotlib</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/Predicting-Titanic-Survival" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
-                    </div>
-                </div>
+                    <article class="project-card fade-up python repo-card" data-category="python" data-project="titanic-analytics">
+                        <div class="project-repo-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository • Data Science</div>
+                        <h3>Titanic Survival Analytics Engine</h3>
+                        <p>Supervised learning pipeline applying feature engineering, statistical modeling, and visual analytics to predict passenger survival outcomes.</p>
+                        <div class="tech">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                            <span>Matplotlib</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Usman444793/Predicting-Titanic-Survival" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
+                            <button type="button" class="case-study-btn" data-open-case="titanic-analytics"><i class="fa-solid fa-diagram-project"></i> Architecture</button>
+                        </div>
+                    </article>
 
-                <div class="project-card fade-up flask" data-category="flask">
-                    <h3>Precision Web Math Solver</h3>
-                    <p>Responsive mathematical computation suite powered by a Python Flask backend and an intuitive, mobile-ready frontend interface.</p>
-                    <div class="tech">
-                        <span>Flask</span>
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/Usman444793/Mathematics-Calcullations" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
-                    </div>
+                    <article class="project-card fade-up flask repo-card" data-category="flask" data-project="math-solver">
+                        <div class="project-repo-badge"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository • Flask Web</div>
+                        <h3>Precision Web Math Solver</h3>
+                        <p>Responsive mathematical computation suite powered by a Python Flask backend and an intuitive, mobile-ready frontend interface.</p>
+                        <div class="tech">
+                            <span>Flask</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Usman444793/Mathematics-Calcullations" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View Project</a>
+                            <button type="button" class="case-study-btn" data-open-case="math-solver"><i class="fa-solid fa-diagram-project"></i> Architecture</button>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -800,131 +862,131 @@
                 <p class="section-subtitle">The Languages, Frameworks, Cloud Infrastructure &amp; AI Systems Behind My Work</p>
             </div>
             <div class="skills-grid skewer">
-                <div class="skill-card fade-up" data-level="88">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="devicon-csharp-plain"></i>
+                    <i class="devicon-csharp-plain" aria-hidden="true"></i>
                     <h3>C# Development</h3>
                     <p>Enterprise Logic, LINQ &amp; Object-Oriented Design</p>
-                    <div class="skill-meter"><span style="--skill-width: 88%"></span></div>
+                    <div class="skill-focus"><span>LINQ</span><span>Async/Await</span><span>Clean OOP</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="86">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="fa-brands fa-microsoft"></i>
+                    <i class="fa-brands fa-microsoft" aria-hidden="true"></i>
                     <h3>.NET &amp; Blazor</h3>
                     <p>Full-Stack ASP.NET Core, Blazor Web Apps &amp; REST APIs</p>
-                    <div class="skill-meter"><span style="--skill-width: 86%"></span></div>
+                    <div class="skill-focus"><span>ASP.NET Core</span><span>Blazor</span><span>EF Core</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="90">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="fa-brands fa-python"></i>
+                    <i class="fa-brands fa-python" aria-hidden="true"></i>
                     <h3>Python Ecosystem</h3>
                     <p>Automation, NumPy, Pandas &amp; Data Pipelines</p>
-                    <div class="skill-meter"><span style="--skill-width: 90%"></span></div>
+                    <div class="skill-focus"><span>NumPy</span><span>Pandas</span><span>Scripting</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="85">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="fa-solid fa-brain"></i>
+                    <i class="fa-solid fa-brain" aria-hidden="true"></i>
                     <h3>AI, ML &amp; Generative AI (RAG)</h3>
                     <p>Scikit-Learn Predictive Models, LLM Workflows, Vector Embeddings &amp; Basic RAG</p>
-                    <div class="skill-meter"><span style="--skill-width: 85%"></span></div>
+                    <div class="skill-focus"><span>Scikit-Learn</span><span>LLMs</span><span>RAG</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="85">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="fa-brands fa-node-js"></i>
+                    <i class="fa-brands fa-node-js" aria-hidden="true"></i>
                     <h3>JavaScript (ES6+) &amp; Node.js</h3>
                     <p>Dynamic DOM Interactivity, Event-Driven Node.js Backends &amp; Async REST APIs</p>
-                    <div class="skill-meter"><span style="--skill-width: 85%"></span></div>
+                    <div class="skill-focus"><span>ES6+</span><span>Node.js</span><span>REST APIs</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="85">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="fa-solid fa-fire"></i>
+                    <i class="fa-solid fa-fire" aria-hidden="true"></i>
                     <h3>Flask Microservices</h3>
                     <p>Rapid Python Web Backends &amp; RESTful API Routing</p>
-                    <div class="skill-meter"><span style="--skill-width: 85%"></span></div>
+                    <div class="skill-focus"><span>REST Routing</span><span>Jinja2</span><span>ML Serving</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="90">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="fa-solid fa-database"></i>
-                    <h3>MS SQL Server &amp; MySQL</h3>
-                    <p>Creating, Querying &amp; Managing Scalable Relational Databases</p>
-                    <div class="skill-meter"><span style="--skill-width: 90%"></span></div>
+                    <i class="fa-solid fa-database" aria-hidden="true"></i>
+                    <h3>MS SQL Server, PostgreSQL &amp; MySQL</h3>
+                    <p>Designing, Indexing &amp; Querying Scalable Relational Databases</p>
+                    <div class="skill-focus"><span>MS SQL</span><span>PostgreSQL</span><span>MySQL</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="84">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="devicon-redis-plain"></i>
+                    <i class="devicon-redis-plain" aria-hidden="true"></i>
                     <h3>Redis Caching &amp; Pub/Sub</h3>
                     <p>High-Speed In-Memory Data Store, Distributed Caching &amp; Session Management</p>
-                    <div class="skill-meter"><span style="--skill-width: 84%"></span></div>
+                    <div class="skill-focus"><span>Caching</span><span>Pub/Sub</span><span>Low Latency</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="85">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="fa-brands fa-docker"></i>
+                    <i class="fa-brands fa-docker" aria-hidden="true"></i>
                     <h3>Docker Containerization</h3>
                     <p>Multi-Stage Container Builds, Docker Compose &amp; Portable Deployments</p>
-                    <div class="skill-meter"><span style="--skill-width: 85%"></span></div>
+                    <div class="skill-focus"><span>Dockerfiles</span><span>Compose</span><span>Portability</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="86">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="fa-brands fa-linux"></i>
+                    <i class="fa-brands fa-linux" aria-hidden="true"></i>
                     <h3>Linux Shell Scripting</h3>
                     <p>Bash Automation, CLI System Administration &amp; Production Server Workflows</p>
-                    <div class="skill-meter"><span style="--skill-width: 86%"></span></div>
+                    <div class="skill-focus"><span>Bash</span><span>CLI Ops</span><span>Automation</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="85">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="devicon-cplusplus-plain"></i>
+                    <i class="devicon-cplusplus-plain" aria-hidden="true"></i>
                     <h3>C++ Engineering</h3>
                     <p>High-Performance OOP, Pointers &amp; Memory Management</p>
-                    <div class="skill-meter"><span style="--chip-fill: 85%; --skill-width: 85%"></span></div>
+                    <div class="skill-focus"><span>STL</span><span>Pointers</span><span>OOP</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="95">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge">Completed</span>
-                    <i class="fa-brands fa-html5"></i>
+                    <i class="fa-brands fa-html5" aria-hidden="true"></i>
                     <h3>HTML5 &amp; Modern CSS3</h3>
                     <p>Semantic SEO-Ready Markup, Responsive Grid, Flexbox &amp; 3D Kinetic Animations</p>
-                    <div class="skill-meter"><span style="--skill-width: 95%"></span></div>
+                    <div class="skill-focus"><span>Semantic HTML</span><span>CSS Grid</span><span>A11y</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="78">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge learning">Currently Learning</span>
-                    <i class="fa-solid fa-vial-circle-check"></i>
+                    <i class="fa-solid fa-vial-circle-check" aria-hidden="true"></i>
                     <h3>Unit Testing Frameworks (xUnit)</h3>
                     <p>Automated Unit Testing, Mocking, Test-Driven Development &amp; .NET QA</p>
-                    <div class="skill-meter"><span style="--skill-width: 78%"></span></div>
+                    <div class="skill-focus"><span>xUnit</span><span>Mocking</span><span>TDD</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="80">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge learning">Currently Learning</span>
-                    <i class="fa-solid fa-diagram-project"></i>
+                    <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
                     <h3>Data Structures &amp; Algorithms</h3>
                     <p>Trees, Graphs, Dynamic Programming &amp; Algorithmic Time-Space Optimization</p>
-                    <div class="skill-meter"><span style="--skill-width: 80%"></span></div>
+                    <div class="skill-focus"><span>Graphs</span><span>DP</span><span>Complexity</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="76">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge learning">Currently Learning</span>
-                    <i class="fa-solid fa-sitemap"></i>
+                    <i class="fa-solid fa-sitemap" aria-hidden="true"></i>
                     <h3>System Design Principles</h3>
                     <p>Scalable Architecture, Load Balancing, Caching Strategies &amp; High Availability</p>
-                    <div class="skill-meter"><span style="--skill-width: 76%"></span></div>
+                    <div class="skill-focus"><span>Scaling</span><span>Caching</span><span>Resilience</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="75">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge learning">Currently Learning</span>
-                    <i class="fa-solid fa-cloud"></i>
+                    <i class="fa-solid fa-cloud" aria-hidden="true"></i>
                     <h3>Cloud, AWS &amp; Distributed Systems</h3>
                     <p>Cloud Compute (EC2/S3/IAM), Microservices Fault Tolerance &amp; Distributed Scaling</p>
-                    <div class="skill-meter"><span style="--skill-width: 75%"></span></div>
+                    <div class="skill-focus"><span>EC2 / S3</span><span>IAM</span><span>Microservices</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="72">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge learning">Currently Learning</span>
-                    <i class="devicon-apachekafka-original"></i>
+                    <i class="devicon-apachekafka-original" aria-hidden="true"></i>
                     <h3>Data Engineering (Kafka &amp; Spark)</h3>
                     <p>Real-Time Event Streaming with Apache Kafka &amp; Distributed Analytics with Spark</p>
-                    <div class="skill-meter"><span style="--skill-width: 72%"></span></div>
+                    <div class="skill-focus"><span>Kafka</span><span>Spark</span><span>Streaming</span></div>
                 </div>
-                <div class="skill-card fade-up" data-level="75">
+                <div class="skill-card fade-up">
                     <span class="skill-status-badge learning">Currently Learning</span>
-                    <i class="fa-brands fa-react"></i>
+                    <i class="fa-brands fa-react" aria-hidden="true"></i>
                     <h3>React Frontend</h3>
                     <p>Component-Driven UI Architecture, React Hooks &amp; Modern SPA State Management</p>
-                    <div class="skill-meter"><span style="--skill-width: 75%"></span></div>
+                    <div class="skill-focus"><span>Components</span><span>Hooks</span><span>State</span></div>
                 </div>
             </div>
         </section>
@@ -1135,18 +1197,71 @@
                 </div>
                 <div class="contact-form">
                     <form id="contact-form">
-                        <input type="text" name="from_name" placeholder="Your Name" required>
-                        <input type="email" name="from_email" placeholder="Your Email Address" required>
-                        <textarea rows="6" name="message" placeholder="Tell me about your role, project, or idea..." required></textarea>
+                        <label for="contact-name" class="sr-only">Your Name</label>
+                        <input id="contact-name" type="text" name="from_name" placeholder="Your Name" autocomplete="name" required>
+                        <label for="contact-email" class="sr-only">Your Email Address</label>
+                        <input id="contact-email" type="email" name="from_email" placeholder="Your Email Address" autocomplete="email" required>
+                        <label for="contact-message" class="sr-only">Your Message</label>
+                        <textarea id="contact-message" rows="6" name="message" placeholder="Tell me about your role, project, or idea..." required></textarea>
                         <button type="submit" id="submit-btn" class="magnetic-btn shimmer-btn">
                             <span class="btn-text">Launch Message</span>
-                            <i class="fa-solid fa-paper-plane"></i>
+                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
                         </button>
                     </form>
                 </div>
             </div>
         </section>
     </main>
+
+    <!-- Accessible Case-Study Architecture Drawer -->
+    <div id="case-study-modal" class="cs-modal" role="dialog" aria-modal="true" aria-labelledby="cs-modal-title" aria-hidden="true" data-lenis-prevent hidden>
+        <div class="cs-backdrop" data-close-modal></div>
+        <div class="cs-panel" role="document" data-lenis-prevent>
+            <div class="cs-header">
+                <div class="cs-header-meta">
+                    <span class="cs-status-pill" id="cs-status">Live Production</span>
+                    <span class="cs-category" id="cs-category">.NET &amp; C#</span>
+                </div>
+                <button type="button" class="cs-close" id="cs-close-btn" aria-label="Close case study" data-close-modal>
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="cs-body" id="cs-body" data-lenis-prevent tabindex="0">
+                <h2 class="cs-title" id="cs-modal-title">Project Title</h2>
+                <p class="cs-summary" id="cs-summary"></p>
+
+                <div class="cs-preview-wrap" id="cs-preview-wrap" hidden>
+                    <img id="cs-preview-img" src="" alt="" width="1440" height="900">
+                </div>
+
+                <div class="cs-sections">
+                    <div class="cs-block">
+                        <h3><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Problem Solved</h3>
+                        <p id="cs-problem"></p>
+                    </div>
+                    <div class="cs-block">
+                        <h3><i class="fa-solid fa-sitemap" aria-hidden="true"></i> Architecture &amp; Data Flow</h3>
+                        <p id="cs-architecture"></p>
+                    </div>
+                    <div class="cs-block">
+                        <h3><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> Key Engineering Trade-offs</h3>
+                        <p id="cs-tradeoffs"></p>
+                    </div>
+                </div>
+
+                <div class="cs-stack-row" id="cs-stack"></div>
+
+                <div class="cs-actions">
+                    <a id="cs-live-link" href="#" target="_blank" rel="noopener noreferrer" class="cs-action-primary" hidden>
+                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Launch Live App
+                    </a>
+                    <a id="cs-repo-link" href="#" target="_blank" rel="noopener noreferrer" class="cs-action-secondary">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i> View Source Code
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <button type="button" class="back-to-top" aria-label="Scroll to top">
         <i class="fa-solid fa-arrow-up"></i>
@@ -1158,13 +1273,32 @@
         </p>
     </footer>
 
-    <div class="toast-message" aria-live="polite"></div>
+    <div class="toast-message" role="status" aria-live="polite" aria-atomic="true"></div>
 
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
     <script>
-        if (typeof emailjs !== "undefined") {
-            emailjs.init("-ucSdltujvZYU5IN4");
+        let emailJsLoadPromise = null;
+        function ensureEmailJsLoaded() {
+            if (typeof emailjs !== "undefined") {
+                return Promise.resolve(emailjs);
+            }
+            if (emailJsLoadPromise) return emailJsLoadPromise;
+            emailJsLoadPromise = new Promise((resolve, reject) => {
+                const script = document.createElement("script");
+                script.src = "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
+                script.async = true;
+                script.onload = () => {
+                    if (typeof emailjs !== "undefined") {
+                        emailjs.init("-ucSdltujvZYU5IN4");
+                        resolve(emailjs);
+                    } else {
+                        reject(new Error("EmailJS failed to initialize"));
+                    }
+                };
+                script.onerror = () => reject(new Error("Failed to load EmailJS"));
+                document.head.appendChild(script);
+            });
+            return emailJsLoadPromise;
         }
 
         const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1182,17 +1316,21 @@
         const backToTop = document.querySelector(".back-to-top");
         const heroImage = document.querySelector(".right img");
 
-        // Smooth Inertial Scrolling (Lenis)
+        // Smooth Inertial Scrolling (Lenis — initialized after defer load, ignores modals)
         let lenis = null;
-        if (typeof Lenis !== "undefined" && !prefersReducedMotion) {
+        function initLenis() {
+            if (lenis || prefersReducedMotion || typeof Lenis === "undefined") return;
             lenis = new Lenis({
-                duration: 1.12,
+                duration: 1.05,
                 easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
                 smoothWheel: true,
                 wheelMultiplier: 1,
-                touchMultiplier: 1.5
+                touchMultiplier: 1.4,
+                prevent: (node) => Boolean(node && node.closest && node.closest("[data-lenis-prevent]"))
             });
         }
+        window.addEventListener("DOMContentLoaded", initLenis);
+        window.addEventListener("load", initLenis);
 
         function setMenuOpen(isOpen) {
             navbar.classList.toggle("open", isOpen);
@@ -1258,41 +1396,55 @@
             });
         }
 
+        // Cached Scroll Geometry (Zero Layout Thrashing During Scroll)
+        const trackedSections = [about, projects, skills, certificates, contact]
+            .filter(Boolean)
+            .map((section) => ({
+                el: section,
+                top: section.offsetTop,
+                link: document.querySelector(`nav .nav-links a[href="#${section.id}"]`)
+            }));
+        let cachedNavHeight = navbar ? (navbar.offsetHeight || 90) : 90;
+        let cachedAboutTop = about ? about.offsetTop : 0;
+        let cachedContactTop = contact ? contact.offsetTop : 0;
+        let cachedDocScrollable = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+
+        function refreshScrollMetrics() {
+            cachedNavHeight = navbar ? (navbar.offsetHeight || 90) : 90;
+            cachedAboutTop = about ? about.offsetTop : 0;
+            cachedContactTop = contact ? contact.offsetTop : 0;
+            cachedDocScrollable = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+            trackedSections.forEach((entry) => {
+                entry.top = entry.el.offsetTop;
+            });
+        }
+
         function updateScrollProgress() {
             if (!scrollProgress) return;
-            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-            const scrolled = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
-            scrollProgress.style.width = `${scrolled}%`;
+            const ratio = Math.min(1, Math.max(0, window.scrollY / cachedDocScrollable));
+            scrollProgress.style.transform = `scaleX(${ratio.toFixed(4)})`;
         }
 
         function setActiveLink() {
-            const navbarHeight = navbar.offsetHeight || 90;
-            const scrollPos = window.scrollY + navbarHeight + 10;
-            const sections = [about, projects, skills, certificates, contact];
+            const scrollPos = window.scrollY + cachedNavHeight + 10;
 
-            if (scrollPos >= about.offsetTop) {
-                navbar.classList.add("scrolled");
-            } else {
-                navbar.classList.remove("scrolled");
-            }
+            navbar.classList.toggle("scrolled", scrollPos >= cachedAboutTop);
 
             navbar.classList.remove("hero-section", "section-dark", "contact-section");
-            if (scrollPos < about.offsetTop) {
+            if (scrollPos < cachedAboutTop) {
                 navbar.classList.add("hero-section");
-            } else if (scrollPos >= contact.offsetTop) {
+            } else if (scrollPos >= cachedContactTop) {
                 navbar.classList.add("contact-section");
             } else {
                 navbar.classList.add("section-dark");
             }
 
             navLinks.forEach((item) => item.classList.remove("active"));
-            for (let i = sections.length - 1; i >= 0; i--) {
-                const section = sections[i];
-                const link = document.querySelector(`nav .nav-links a[href="#${section.id}"]`);
-                if (!link) continue;
-                const sectionTop = section.offsetTop - navbarHeight - 10;
-                if (scrollPos >= sectionTop) {
-                    link.classList.add("active");
+            for (let i = trackedSections.length - 1; i >= 0; i--) {
+                const entry = trackedSections[i];
+                if (!entry.link) continue;
+                if (scrollPos >= entry.top - cachedNavHeight - 10) {
+                    entry.link.classList.add("active");
                     break;
                 }
             }
@@ -1311,18 +1463,20 @@
         if (backToTop) {
             backToTop.addEventListener("click", () => {
                 if (lenis) {
-                    lenis.scrollTo(0, { duration: 1.2 });
+                    lenis.scrollTo(0, { duration: 1.1 });
                 } else {
                     window.scrollTo({ top: 0, behavior: "smooth" });
                 }
             });
         }
 
-        // Fallback velocity tracker when native scroll is active
+        // RAF-Throttled Scroll Handler & Fallback Velocity Tracker
         let prevScrollY = window.scrollY;
         let nativeVelocity = 0;
+        let scrollRafPending = false;
 
-        function onScrollUpdate() {
+        function runScrollFrame() {
+            scrollRafPending = false;
             const currentY = window.scrollY;
             nativeVelocity = currentY - prevScrollY;
             prevScrollY = currentY;
@@ -1332,11 +1486,21 @@
             updateHeroImageOnScroll();
         }
 
-        window.addEventListener("scroll", onScrollUpdate, { passive: true });
+        window.addEventListener("scroll", () => {
+            if (!scrollRafPending) {
+                scrollRafPending = true;
+                requestAnimationFrame(runScrollFrame);
+            }
+        }, { passive: true });
+        window.addEventListener("resize", () => {
+            refreshScrollMetrics();
+            updateScrollProgress();
+        }, { passive: true });
 
+        // Fast-Dismiss Skeleton Preloader (Unblocks LCP as soon as Hero Portrait is Ready)
         let preloaderHidden = false;
         const preloaderStartTime = performance.now();
-        const minSkeletonMs = prefersReducedMotion ? 0 : 620;
+        const minSkeletonMs = prefersReducedMotion ? 0 : 180;
 
         function hidePreloader() {
             if (preloaderHidden) return;
@@ -1352,28 +1516,43 @@
                 preloader.classList.add("loaded");
                 setTimeout(() => {
                     preloader.style.display = "none";
-                }, 600);
+                }, 480);
             }
 
-            // Trigger choreographed Hero 3D entrance
+            // Trigger choreographed Hero 3D entrance & snap SVG nodes once settled
             requestAnimationFrame(() => {
                 document.body.classList.add("hero-ready");
+                scheduleHeroNetworkSync(520);
                 setTimeout(() => {
                     document.body.classList.add("hero-idle");
-                }, 980);
+                }, 860);
             });
         }
 
-        window.addEventListener("load", () => {
+        function readyToRevealHero() {
+            refreshScrollMetrics();
             setActiveLink();
-            hidePreloader();
             updateBackToTop();
             updateScrollProgress();
             updateHeroImageOnScroll();
-        });
-        setTimeout(hidePreloader, 2200);
+            hidePreloader();
+        }
 
-        // Typewriter Effect with clean pause state
+        if (heroImage && !heroImage.complete) {
+            heroImage.addEventListener("load", readyToRevealHero, { once: true });
+            heroImage.addEventListener("error", readyToRevealHero, { once: true });
+        } else {
+            window.addEventListener("DOMContentLoaded", readyToRevealHero, { once: true });
+        }
+
+        window.addEventListener("load", () => {
+            refreshScrollMetrics();
+            readyToRevealHero();
+            scheduleHeroNetworkSync(300);
+        });
+        setTimeout(readyToRevealHero, 950);
+
+        // Typewriter Effect with Reduced-Motion Respect
         const roles = [
             "Full-Stack .NET & Python Engineer",
             "AI & Machine Learning Builder",
@@ -1386,6 +1565,7 @@
         let deleting = false;
 
         function updateTyping() {
+            if (!typedText || prefersReducedMotion) return;
             const current = roles[roleIndex];
             if (!deleting) {
                 charIndex++;
@@ -1408,43 +1588,372 @@
                 setTimeout(updateTyping, 42);
             }
         }
-        updateTyping();
+        if (typedText && !prefersReducedMotion) {
+            updateTyping();
+        }
 
-        // Project Category Filtering with Smooth 3D Pop Cascade
-        const filterBtns = document.querySelectorAll(".filter-btn");
-        const projectCards = document.querySelectorAll(".project-card");
+        // Dynamic Truth Sync: Live-URL Shipped Count, Certs, Skills & Filter Counts
+        const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
+        const projectCards = Array.from(document.querySelectorAll("#project .project-card"));
+        const filterStatus = document.getElementById("filter-status");
 
-        filterBtns.forEach((btn) => {
-            btn.addEventListener("click", () => {
-                filterBtns.forEach((b) => {
-                    b.classList.remove("active");
-                    b.setAttribute("aria-selected", "false");
-                });
-                btn.classList.add("active");
-                btn.setAttribute("aria-selected", "true");
+        function syncDynamicPortfolioCounts() {
+            // Count ONLY projects that have a live deployment URL (a.live-link)
+            const liveShippedCount = projectCards.filter((card) => Boolean(card.querySelector("a.live-link[href]"))).length;
+            const certCount = document.querySelectorAll("#certificates .certificate-card").length;
+            const skillCount = document.querySelectorAll("#skills .skill-card").length;
 
-                const filter = btn.dataset.filter;
-                let visibleIndex = 0;
+            const statMap = {
+                "live-projects": liveShippedCount,
+                "certifications": certCount,
+                "skills": skillCount
+            };
 
-                projectCards.forEach((card) => {
-                    const matches = filter === "all" || card.dataset.category === filter;
-                    card.classList.remove("filter-pop");
-
-                    if (matches) {
-                        card.classList.remove("hidden-card");
-                        card.style.setProperty("--filter-delay", `${visibleIndex * 55}ms`);
-                        visibleIndex++;
-                        void card.offsetWidth;
-                        card.classList.add("show", "entered", "filter-pop");
-                    } else {
-                        card.classList.add("hidden-card");
-                    }
-                });
-
-                if (lenis) {
-                    requestAnimationFrame(() => lenis.resize());
+            Object.entries(statMap).forEach(([key, value]) => {
+                const el = document.querySelector(`.stat-number[data-stat="${key}"]`);
+                if (el && value > 0) {
+                    el.dataset.target = String(value);
+                    el.textContent = String(value);
                 }
             });
+
+            filterBtns.forEach((btn) => {
+                const filter = btn.dataset.filter;
+                const count = filter === "all"
+                    ? projectCards.length
+                    : projectCards.filter((card) => card.dataset.category === filter).length;
+                const countBadge = btn.querySelector(".filter-count");
+                if (countBadge) {
+                    countBadge.textContent = String(count);
+                }
+            });
+        }
+        syncDynamicPortfolioCounts();
+
+        // Project Category Filtering with Group Auto-Hide, Keyboard Tablist & 3D Pop Cascade
+        const projectGroups = Array.from(document.querySelectorAll("#project .project-group"));
+
+        function applyProjectFilter(activeBtn) {
+            filterBtns.forEach((b) => {
+                const isSelected = b === activeBtn;
+                b.classList.toggle("active", isSelected);
+                b.setAttribute("aria-selected", String(isSelected));
+            });
+
+            const filter = activeBtn.dataset.filter;
+            let visibleIndex = 0;
+
+            projectCards.forEach((card) => {
+                const matches = filter === "all" || card.dataset.category === filter;
+                card.classList.remove("filter-pop");
+
+                if (matches) {
+                    card.classList.remove("hidden-card");
+                    card.style.setProperty("--filter-delay", `${visibleIndex * 45}ms`);
+                    visibleIndex++;
+                    void card.offsetWidth;
+                    card.classList.add("show", "entered", "filter-pop");
+                } else {
+                    card.classList.add("hidden-card");
+                }
+            });
+
+            projectGroups.forEach((group) => {
+                const hasVisible = group.querySelector(".project-card:not(.hidden-card)") !== null;
+                group.classList.toggle("is-empty", !hasVisible);
+            });
+
+            if (filterStatus) {
+                const label = activeBtn.childNodes[0] ? activeBtn.childNodes[0].textContent.trim() : "selected";
+                filterStatus.textContent = `Showing ${visibleIndex} ${label} project${visibleIndex === 1 ? "" : "s"}`;
+            }
+
+            requestAnimationFrame(() => {
+                refreshScrollMetrics();
+                if (lenis) lenis.resize();
+            });
+        }
+
+        filterBtns.forEach((btn, index) => {
+            btn.addEventListener("click", () => applyProjectFilter(btn));
+            btn.addEventListener("keydown", (e) => {
+                let nextIndex = null;
+                if (e.key === "ArrowRight") nextIndex = (index + 1) % filterBtns.length;
+                else if (e.key === "ArrowLeft") nextIndex = (index - 1 + filterBtns.length) % filterBtns.length;
+                else if (e.key === "Home") nextIndex = 0;
+                else if (e.key === "End") nextIndex = filterBtns.length - 1;
+
+                if (nextIndex !== null) {
+                    e.preventDefault();
+                    filterBtns[nextIndex].focus();
+                    applyProjectFilter(filterBtns[nextIndex]);
+                }
+            });
+        });
+
+        // Accessible Case-Study Drawer Data & Controller
+        const CASE_STUDIES = {
+            "quantum-count": {
+                title: "Quantum Count — Enterprise Inventory Engine",
+                category: ".NET & C# • Enterprise Operations",
+                status: "Live Production",
+                summary: "Real-time inventory, equipment tracking, and project resource allocation platform built for multi-site material visibility.",
+                image: "Quantum Count.webp",
+                imageAlt: "Quantum Count dark emerald enterprise inventory management dashboard",
+                problem: "Operations teams tracking construction materials and field equipment across concurrent projects suffered from stale spreadsheet counts, missed low-stock reorder thresholds, and un-audited transactions.",
+                architecture: "Blazor Interactive Server streams real-time state updates over SignalR from an ASP.NET Core service layer backed by MS SQL Server. KPI aggregates (Total Materials, Low Stock, Equipment, Active Projects) and transaction ledgers query normalized tables with indexed projections.",
+                tradeoffs: "Chose Blazor Interactive Server over a standalone SPA to eliminate client-side API serialization overhead and keep business validation strictly server-side, trading minimal SignalR circuit memory for instant real-time UI consistency.",
+                stack: ["Blazor Interactive Server", "ASP.NET Core", "C#", "MS SQL Server", "EF Core", "SignalR"],
+                liveUrl: "https://quantumcount.runasp.net/",
+                repoUrl: "https://github.com/Usman444793/Quantum_Count"
+            },
+            "clippy": {
+                title: "Clippy — Enterprise URL Shortener & Analytics",
+                category: ".NET & C# • High-Throughput Web",
+                status: "Live Production",
+                summary: "Low-latency link shortening and telemetry workspace with L1 in-memory caching, automated SSRF protection, and instant SVG QR generation.",
+                image: "clippy.webp",
+                imageAlt: "Clippy enterprise URL shortener and analytics dashboard",
+                problem: "Standard link shorteners either expose redirects to open-redirect/SSRF abuse or hammer the primary database on every redirect hit, degrading latency under viral traffic spikes.",
+                architecture: "ASP.NET Core handles collision-free slug resolution with a hot L1 IMemoryCache lookup before falling back to PostgreSQL. Incoming URLs pass a strict SSRF/phishing validator before persistence, while click telemetry logs asynchronously and vector SVG QR codes generate on demand.",
+                tradeoffs: "Prioritized L1 MemoryCache for sub-millisecond read latency on single-node deployments while structuring the cache interface so Redis can drop in seamlessly for horizontal multi-instance scale-out.",
+                stack: ["Blazor Interactive Server", "ASP.NET Core", "PostgreSQL", "IMemoryCache", "SSRF Guard", "SVG QR"],
+                liveUrl: "https://clippy.runasp.net",
+                repoUrl: "https://github.com/Usman444793/Clippy"
+            },
+            "hexshield": {
+                title: "HexShield — Multi-Tenant LMS Platform",
+                category: ".NET & C# • SaaS Architecture",
+                status: "Live Production",
+                summary: "Zero-trust multi-tenant Learning Management System featuring tenant isolation, granular RBAC authorization, and JWT refresh token rotation.",
+                image: "hexshield.webp",
+                imageAlt: "HexShield multi-tenant LMS admin command center",
+                problem: "Organizations running separate academies on a shared LMS platform risk cross-tenant data leaks, coarse permission models, and hijacked long-lived session tokens.",
+                architecture: "Decoupled Blazor WebAssembly client communicates with a hardened ASP.NET Core REST API and MS SQL Server. Global query filters enforce tenant isolation at the data-access boundary, paired with role-based claims policies and short-lived JWTs with refresh-token rotation.",
+                tradeoffs: "Adopted shared-database tenant-discriminator isolation rather than per-tenant databases to keep hosting costs lean and schema migrations atomic, compensated by strict middleware-injected TenantId scoping.",
+                stack: ["Blazor WebAssembly", "ASP.NET Core", "MS SQL Server", "Multi-Tenancy", "RBAC", "JWT Rotation"],
+                liveUrl: "https://hexshield.runasp.net",
+                repoUrl: "https://github.com/Usman444793/HexShield"
+            },
+            "taskflow": {
+                title: "TaskFlow — Modern Blazor Workspace",
+                category: ".NET & C# • Productivity",
+                status: "Source Repository",
+                summary: "Task orchestration workspace with authenticated user flows, dynamic status pipelines, and reactive Blazor component updates.",
+                problem: "Small teams needed a lightweight, zero-bloat task tracker with clean user isolation and instant status transitions.",
+                architecture: "Component-driven Blazor UI connected to strongly typed C# domain services managing task lifecycles, registration flows, and filtered board states.",
+                tradeoffs: "Kept state transitions synchronous and strongly typed inside C# components to maximize maintainability and eliminate JavaScript state-sync bugs.",
+                stack: ["C#", "Blazor", ".NET", "Authentication"],
+                liveUrl: "",
+                repoUrl: "https://github.com/Usman444793/TaskFlow"
+            },
+            "emotion-detector": {
+                title: "AI Emotion Recognition Engine",
+                category: "AI & Machine Learning • Computer Vision",
+                status: "Source Repository",
+                summary: "Real-time facial emotion classification web app pairing deep learning inference with a responsive Flask web server.",
+                problem: "Deploying computer vision models into accessible browser workflows requires bridging frame preprocessing, model inference, and low-friction HTTP responses.",
+                architecture: "Python Flask serves the web interface and handles image/frame payloads routed through a preprocessing pipeline into a trained deep-learning emotion classifier.",
+                tradeoffs: "Optimized preprocessing resolution before inference to keep CPU response latency practical while maintaining clear emotion classification accuracy.",
+                stack: ["Python", "Flask", "Computer Vision", "Deep Learning"],
+                liveUrl: "",
+                repoUrl: "https://github.com/Usman444793/Emotion-detector"
+            },
+            "fraud-shield": {
+                title: "Financial Fraud Shield — ML Detector",
+                category: "AI & Machine Learning • Anomaly Detection",
+                status: "Source Repository",
+                summary: "Supervised ML pipeline engineered to detect highly imbalanced fraudulent credit card transactions with strong precision-recall balance.",
+                problem: "Credit card fraud datasets are severely class-imbalanced (<0.2% fraud), causing naive accuracy-optimized models to miss real fraudulent activity.",
+                architecture: "End-to-end Pandas preprocessing, feature scaling, and Scikit-learn classification pipeline evaluated via precision, recall, confusion matrices, and Matplotlib diagnostics.",
+                tradeoffs: "Evaluated models on Precision-Recall and F1 rather than raw accuracy to minimize false negatives on fraudulent transactions without overwhelming analysts with false alarms.",
+                stack: ["Python", "Scikit-Learn", "Pandas", "Matplotlib"],
+                liveUrl: "",
+                repoUrl: "https://github.com/Usman444793/Credit-card-fraud-detection"
+            },
+            "flask-crud": {
+                title: "Full-Stack Flask CRUD Platform",
+                category: "Flask & Web • Full-Stack",
+                status: "Source Repository",
+                summary: "Clean RESTful data management web application delivering full Create, Read, Update, and Delete workflows.",
+                problem: "Demonstrates clean separation of HTTP routing, form validation, persistent record management, and responsive UI feedback without heavy frontend frameworks.",
+                architecture: "Modular Flask routes render server-side templates and persist mutations with clean validation and deterministic redirect-after-post patterns.",
+                tradeoffs: "Server-rendered templates keep initial page payloads minimal and SEO-friendly while maintaining clean, predictable request lifecycles.",
+                stack: ["Flask", "Python", "HTML5", "CSS3", "JavaScript"],
+                liveUrl: "",
+                repoUrl: "https://github.com/Usman444793/CRUD-App"
+            },
+            "library-system": {
+                title: "Smart Library Management System",
+                category: ".NET & C# • Object-Oriented Systems",
+                status: "Source Repository",
+                summary: "Modular C# & .NET library automation engine managing book catalogs, member borrowing records, and fast inventory search.",
+                problem: "Manual library circulation tracking leads to duplicate book entries, lost due-date records, and slow lookup times.",
+                architecture: "Encapsulated C# domain models (Books, Members, Loans) separate business rules from presentation logic using clean OOP principles.",
+                tradeoffs: "Focused on strict encapsulation and clean class boundaries so persistence storage can swap cleanly from file-backed records to SQL Server.",
+                stack: ["C#", ".NET", "Object-Oriented Design"],
+                liveUrl: "",
+                repoUrl: "https://github.com/Usman444793/Library-Management-System"
+            },
+            "rain-predictor": {
+                title: "Atmospheric Rain Forecasting Model",
+                category: "AI & Machine Learning • Predictive Analytics",
+                status: "Source Repository",
+                summary: "Supervised weather forecasting pipeline trained on historical atmospheric indicators to estimate rainfall probability.",
+                problem: "Raw meteorological datasets contain missing sensor readings, skewed distributions, and correlated atmospheric variables that degrade raw model quality.",
+                architecture: "Data cleaning and feature transformation in Pandas feed into Scikit-learn classifiers with comparative evaluation plots generated in Matplotlib.",
+                tradeoffs: "Prioritized interpretable feature pipelines and reproducible train/test splits over opaque black-box ensembling.",
+                stack: ["Python", "Scikit-Learn", "Pandas", "Matplotlib"],
+                liveUrl: "",
+                repoUrl: "https://github.com/Usman444793/Rain_Predictor"
+            },
+            "titanic-analytics": {
+                title: "Titanic Survival Analytics Engine",
+                category: "AI & Machine Learning • Feature Engineering",
+                status: "Source Repository",
+                summary: "Structured data science workflow applying feature engineering, missing-value imputation, and supervised classification.",
+                problem: "Extracting strong predictive signal from sparse tabular passenger records with missing ages, cabin labels, and mixed categorical attributes.",
+                architecture: "Exploratory analysis and imputation pipeline in Pandas + Matplotlib paired with Scikit-learn supervised models and cross-validated scoring.",
+                tradeoffs: "Focused on disciplined feature engineering and leakage-free preprocessing rather than overfitting to training noise.",
+                stack: ["Python", "Machine Learning", "Pandas", "Matplotlib"],
+                liveUrl: "",
+                repoUrl: "https://github.com/Usman444793/Predicting-Titanic-Survival"
+            },
+            "math-solver": {
+                title: "Precision Web Math Solver",
+                category: "Flask & Web • Computation Suite",
+                status: "Source Repository",
+                summary: "Mobile-ready mathematical calculation suite powered by a Python Flask backend and clean browser UI.",
+                problem: "Students and developers need quick, dependable multi-formula calculations without bloated desktop suites.",
+                architecture: "Flask backend parses and validates expression parameters safely on the server and returns formatted computational outputs to a responsive HTML5/CSS3 frontend.",
+                tradeoffs: "Kept calculation logic server-side in Python for uniform precision and easy extensibility across algebraic and statistical operations.",
+                stack: ["Flask", "Python", "HTML5", "CSS3"],
+                liveUrl: "",
+                repoUrl: "https://github.com/Usman444793/Mathematics-Calcullations"
+            }
+        };
+
+        const csModal = document.getElementById("case-study-modal");
+        const csPanel = csModal ? csModal.querySelector(".cs-panel") : null;
+        const csBody = document.getElementById("cs-body");
+        const csCloseBtn = document.getElementById("cs-close-btn");
+        const csTitle = document.getElementById("cs-modal-title");
+        const csCategory = document.getElementById("cs-category");
+        const csStatus = document.getElementById("cs-status");
+        const csSummary = document.getElementById("cs-summary");
+        const csPreviewWrap = document.getElementById("cs-preview-wrap");
+        const csPreviewImg = document.getElementById("cs-preview-img");
+        const csProblem = document.getElementById("cs-problem");
+        const csArchitecture = document.getElementById("cs-architecture");
+        const csTradeoffs = document.getElementById("cs-tradeoffs");
+        const csStack = document.getElementById("cs-stack");
+        const csLiveLink = document.getElementById("cs-live-link");
+        const csRepoLink = document.getElementById("cs-repo-link");
+        let lastFocusedTrigger = null;
+
+        function openCaseStudy(projectId, triggerEl) {
+            const data = CASE_STUDIES[projectId];
+            if (!csModal || !data) return;
+
+            lastFocusedTrigger = triggerEl || document.activeElement;
+            csTitle.textContent = data.title;
+            csCategory.textContent = data.category;
+            csStatus.textContent = data.status;
+            csStatus.classList.toggle("is-live", Boolean(data.liveUrl));
+            csSummary.textContent = data.summary;
+            csProblem.textContent = data.problem;
+            csArchitecture.textContent = data.architecture;
+            csTradeoffs.textContent = data.tradeoffs;
+
+            if (data.image) {
+                csPreviewImg.src = data.image;
+                csPreviewImg.alt = data.imageAlt || data.title;
+                csPreviewWrap.hidden = false;
+            } else {
+                csPreviewWrap.hidden = true;
+                csPreviewImg.removeAttribute("src");
+            }
+
+            csStack.innerHTML = "";
+            data.stack.forEach((item) => {
+                const span = document.createElement("span");
+                span.textContent = item;
+                csStack.appendChild(span);
+            });
+
+            if (data.liveUrl) {
+                csLiveLink.href = data.liveUrl;
+                csLiveLink.hidden = false;
+            } else {
+                csLiveLink.hidden = true;
+                csLiveLink.href = "#";
+            }
+            csRepoLink.href = data.repoUrl;
+
+            csModal.hidden = false;
+            csModal.setAttribute("aria-hidden", "false");
+            document.body.classList.add("modal-open");
+            if (csBody) csBody.scrollTop = 0;
+            requestAnimationFrame(() => csModal.classList.add("open"));
+
+            if (lenis) lenis.stop();
+            if (csCloseBtn) csCloseBtn.focus({ preventScroll: true });
+        }
+
+        function closeCaseStudy() {
+            if (!csModal || csModal.hidden) return;
+            csModal.classList.remove("open");
+            csModal.setAttribute("aria-hidden", "true");
+            document.body.classList.remove("modal-open");
+
+            const finalizeClose = () => {
+                csModal.hidden = true;
+                if (lenis && !navbar.classList.contains("open")) lenis.start();
+                if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === "function") {
+                    lastFocusedTrigger.focus({ preventScroll: true });
+                }
+            };
+
+            if (prefersReducedMotion) {
+                finalizeClose();
+            } else {
+                window.setTimeout(finalizeClose, 260);
+            }
+        }
+
+        document.querySelectorAll("[data-open-case]").forEach((trigger) => {
+            trigger.addEventListener("click", (e) => {
+                e.stopPropagation();
+                openCaseStudy(trigger.dataset.openCase, trigger);
+            });
+            trigger.addEventListener("keydown", (e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    openCaseStudy(trigger.dataset.openCase, trigger);
+                }
+            });
+        });
+
+        if (csModal) {
+            csModal.querySelectorAll("[data-close-modal]").forEach((el) => {
+                el.addEventListener("click", closeCaseStudy);
+            });
+        }
+
+        // Guarantee smooth native mouse-wheel & trackpad scrolling inside the Case-Study drawer
+        if (csPanel) {
+            csPanel.addEventListener("wheel", (e) => {
+                e.stopPropagation();
+            }, { passive: true });
+            csPanel.addEventListener("touchmove", (e) => {
+                e.stopPropagation();
+            }, { passive: true });
+        }
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && csModal && !csModal.hidden) {
+                closeCaseStudy();
+            }
         });
 
         // Magnetic CTA & Social Buttons
@@ -1492,6 +2001,11 @@
         let targetHeroY = 0;
         let currentHeroX = 0;
         let currentHeroY = 0;
+        let heroNetworkSyncUntil = performance.now() + 800;
+
+        function scheduleHeroNetworkSync(durationMs = 460) {
+            heroNetworkSyncUntil = Math.max(heroNetworkSyncUntil, performance.now() + durationMs);
+        }
 
         function setActiveHeroChip(activeIndex) {
             if (!heroNodeSvg) return;
@@ -1505,6 +2019,7 @@
                     b.el.classList.toggle("is-active", idx === activeIndex);
                 }
             });
+            scheduleHeroNetworkSync(480);
         }
 
         heroChips.forEach((chip, idx) => {
@@ -1608,7 +2123,10 @@
             });
         }
 
-        window.addEventListener("resize", updateHeroNodeNetwork, { passive: true });
+        window.addEventListener("resize", () => {
+            updateHeroNodeNetwork();
+            scheduleHeroNetworkSync(300);
+        }, { passive: true });
         updateHeroNodeNetwork();
 
         if (hero) {
@@ -1617,11 +2135,13 @@
                 const rect = hero.getBoundingClientRect();
                 targetHeroX = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
                 targetHeroY = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
-            });
+                scheduleHeroNetworkSync(400);
+            }, { passive: true });
 
             hero.addEventListener("mouseleave", () => {
                 targetHeroX = 0;
                 targetHeroY = 0;
+                scheduleHeroNetworkSync(400);
             });
         }
 
@@ -1637,9 +2157,9 @@
                 card.prepend(spotlight);
             }
 
-            const isWideAbout = card.classList.contains("about-card");
-            const maxTilt = isWideAbout ? 2.4 : 7.5;
-            const hoverLift = isWideAbout ? -5 : -12;
+            const isWideCard = card.classList.contains("about-card") || card.classList.contains("has-preview");
+            const maxTilt = isWideCard ? 2.2 : 7.5;
+            const hoverLift = isWideCard ? -6 : -12;
 
             const state = {
                 card,
@@ -1679,14 +2199,22 @@
             });
         });
 
-        // Unified 60fps Motion Loop (Lenis + Scroll-Velocity Skew + 3D Card Lerp + Hero Parallax)
+        // Unified 60fps Motion Loop (Pauses When Tab Hidden + On-Demand Hero Node Sync)
         const skewers = document.querySelectorAll(".skewer");
         let currentSkew = 0;
+        let motionRafId = null;
 
         function motionTick(time) {
+            if (document.hidden) {
+                motionRafId = null;
+                return;
+            }
+
             if (lenis) {
                 lenis.raf(time);
             }
+
+            let heroMoved = false;
 
             if (!prefersReducedMotion && window.innerWidth >= 768) {
                 // 1. Scroll-velocity skew
@@ -1709,6 +2237,7 @@
 
                 // 2. Hero stage parallax
                 if (Math.abs(targetHeroX - currentHeroX) > 0.001 || Math.abs(targetHeroY - currentHeroY) > 0.001) {
+                    heroMoved = true;
                     currentHeroX += (targetHeroX - currentHeroX) * 0.08;
                     currentHeroY += (targetHeroY - currentHeroY) * 0.08;
                     heroChips.forEach((chip) => {
@@ -1723,7 +2252,8 @@
                 }
             }
 
-            if (window.scrollY < window.innerHeight * 1.15) {
+            // Only re-measure SVG node geometry when hero parallax or chip transitions are active
+            if (window.scrollY < window.innerHeight * 1.15 && (heroMoved || time < heroNetworkSyncUntil)) {
                 updateHeroNodeNetwork();
             }
 
@@ -1751,11 +2281,23 @@
                 }
             });
 
-            requestAnimationFrame(motionTick);
+            motionRafId = requestAnimationFrame(motionTick);
         }
-        requestAnimationFrame(motionTick);
 
-        // Staggered Scroll Reveal, Skill Meter Fill & Animated Stats Counter
+        function startMotionLoop() {
+            if (motionRafId === null && !document.hidden) {
+                motionRafId = requestAnimationFrame(motionTick);
+            }
+        }
+        document.addEventListener("visibilitychange", () => {
+            if (!document.hidden) {
+                scheduleHeroNetworkSync(260);
+                startMotionLoop();
+            }
+        });
+        startMotionLoop();
+
+        // Staggered Scroll Reveal & Animated Stats Counter (Never Shows 0 on Failure)
         let statsAnimated = false;
 
         function animateStats() {
@@ -1763,17 +2305,25 @@
             statsAnimated = true;
             document.querySelectorAll(".stat-number").forEach((counter) => {
                 const target = parseInt(counter.dataset.target, 10);
-                const duration = 1400;
+                if (!Number.isFinite(target)) return;
+
+                if (prefersReducedMotion) {
+                    counter.textContent = String(target);
+                    return;
+                }
+
+                const startVal = target >= 10 ? Math.max(1, Math.floor(target * 0.2)) : 1;
+                const duration = 950;
                 const startTime = performance.now();
 
                 function step(now) {
                     const progress = Math.min((now - startTime) / duration, 1);
                     const eased = 1 - Math.pow(1 - progress, 3);
-                    counter.textContent = Math.floor(eased * target);
+                    counter.textContent = String(Math.round(startVal + eased * (target - startVal)));
                     if (progress < 1) {
                         requestAnimationFrame(step);
                     } else {
-                        counter.textContent = target;
+                        counter.textContent = String(target);
                     }
                 }
                 requestAnimationFrame(step);
@@ -1793,9 +2343,6 @@
 
             if (el.id === "about") {
                 animateStats();
-            }
-            if (el.classList.contains("skill-card")) {
-                el.classList.add("meter-ready");
             }
         }
 
@@ -1843,61 +2390,112 @@
         window.addEventListener("load", checkVisibleFadeUps);
         requestAnimationFrame(checkVisibleFadeUps);
 
-        // Copy Email to Clipboard
+        // Copy Email to Clipboard with Resilient Fallback & Accessible Confirmation
         const copyEmailBtn = document.querySelector(".copy-email-btn");
+        function copyTextFallback(text) {
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.setAttribute("readonly", "");
+            textarea.style.position = "fixed";
+            textarea.style.opacity = "0";
+            document.body.appendChild(textarea);
+            textarea.select();
+            let copied = false;
+            try {
+                copied = document.execCommand("copy");
+            } catch (_) {
+                copied = false;
+            }
+            document.body.removeChild(textarea);
+            return copied;
+        }
+
         if (copyEmailBtn) {
-            copyEmailBtn.addEventListener("click", () => {
-                const email = copyEmailBtn.dataset.email;
-                navigator.clipboard.writeText(email).then(() => {
-                    const icon = copyEmailBtn.querySelector("i");
-                    icon.className = "fa-solid fa-check";
-                    showToast("Email copied to clipboard!", "success");
-                    setTimeout(() => {
-                        icon.className = "fa-regular fa-copy";
-                    }, 2000);
-                });
+            let copyResetTimer = null;
+            copyEmailBtn.addEventListener("click", async () => {
+                const email = copyEmailBtn.dataset.email || "ua655128@gmail.com";
+                let ok = false;
+                if (navigator.clipboard && window.isSecureContext) {
+                    try {
+                        await navigator.clipboard.writeText(email);
+                        ok = true;
+                    } catch (_) {
+                        ok = copyTextFallback(email);
+                    }
+                } else {
+                    ok = copyTextFallback(email);
+                }
+
+                const icon = copyEmailBtn.querySelector("i");
+                if (ok) {
+                    copyEmailBtn.classList.add("copied");
+                    copyEmailBtn.setAttribute("aria-label", "Email copied to clipboard");
+                    if (icon) icon.className = "fa-solid fa-check";
+                    showToast("Email copied: " + email, "success");
+                    clearTimeout(copyResetTimer);
+                    copyResetTimer = window.setTimeout(() => {
+                        copyEmailBtn.classList.remove("copied");
+                        copyEmailBtn.setAttribute("aria-label", "Copy email address");
+                        if (icon) icon.className = "fa-regular fa-copy";
+                    }, 2200);
+                } else {
+                    showToast("Could not copy automatically — please email " + email, "error");
+                }
             });
         }
 
-        // Contact Form Submission with Interactive Loading State
+        // Contact Form Submission with Lazy-Loaded EmailJS, Validation & Loading State
         const contactForm = document.getElementById("contact-form");
         const submitBtn = document.getElementById("submit-btn");
 
-        contactForm.addEventListener("submit", function (e) {
+        contactForm.addEventListener("focusin", () => {
+            ensureEmailJsLoaded().catch(() => {});
+        }, { once: true });
+
+        contactForm.addEventListener("submit", async function (e) {
             e.preventDefault();
-            if (typeof emailjs === "undefined") {
-                showToast("Email service unavailable offline. Please email directly.", "error");
+            const nameVal = (this.elements.from_name?.value || "").trim();
+            const emailVal = (this.elements.from_email?.value || "").trim();
+            const msgVal = (this.elements.message?.value || "").trim();
+
+            if (!nameVal || !emailVal || !msgVal) {
+                showToast("Please complete your name, email, and message.", "error");
                 return;
             }
+
             const btnText = submitBtn.querySelector(".btn-text");
             const btnIcon = submitBtn.querySelector("i");
             submitBtn.disabled = true;
             btnText.textContent = "Sending...";
             btnIcon.className = "fa-solid fa-spinner fa-spin";
 
-            emailjs
-                .sendForm("service_lgupbvo", "template_xt15kek", this)
-                .then(() => {
-                    showToast("Message sent successfully! I'll reply soon.", "success");
-                    this.reset();
-                })
-                .catch((error) => {
-                    console.error(error);
-                    showToast("Failed to send message. Please try again.", "error");
-                })
-                .finally(() => {
-                    submitBtn.disabled = false;
-                    btnText.textContent = "Launch Message";
-                    btnIcon.className = "fa-solid fa-paper-plane";
-                });
+            try {
+                const emailClient = await ensureEmailJsLoaded();
+                await emailClient.sendForm("service_lgupbvo", "template_xt15kek", this);
+                showToast("Message sent successfully! I'll reply within 24 hours.", "success");
+                this.reset();
+            } catch (error) {
+                console.error(error);
+                showToast("Unable to send right now. Please email ua655128@gmail.com directly.", "error");
+            } finally {
+                submitBtn.disabled = false;
+                btnText.textContent = "Launch Message";
+                btnIcon.className = "fa-solid fa-paper-plane";
+            }
         });
 
+        let toastTimer = null;
         function showToast(message, type) {
-            toast.textContent = message;
+            clearTimeout(toastTimer);
+            toast.classList.remove("show", "success", "error");
+            const iconClass = type === "error" ? "fa-solid fa-circle-exclamation" : "fa-solid fa-circle-check";
+            toast.innerHTML = `<i class="${iconClass}" aria-hidden="true"></i><span></span>`;
+            toast.querySelector("span").textContent = message;
+            void toast.offsetWidth;
             toast.classList.add("show", type);
-            window.setTimeout(() => {
+            toastTimer = window.setTimeout(() => {
                 toast.classList.remove("show", "success", "error");
-            }, 3200);
+            }, 3400);
         }        
     </script>
     <script type="application/ld+json">
@@ -1906,8 +2504,8 @@
     "@type": "Person",
     "name": "Muhammad Usman Amjad",
     "url": "https://usman444793.github.io/personal-portfolio/",
-    "image": "https://usman444793.github.io/personal-portfolio/Usman%20Amjad.webp",
-    "jobTitle": ".NET Full Stack Developer",
+    "image": "https://usman444793.github.io/personal-portfolio/Usman.webp",
+    "jobTitle": ".NET Full-Stack Engineer & AI Developer",
     "knowsAbout": [
         "C#",
         ".NET",
@@ -1916,7 +2514,13 @@
         "Python",
         "Flask",
         "Machine Learning",
-        "MS SQL Server"
+        "Generative AI",
+        "RAG",
+        "Node.js",
+        "MS SQL Server",
+        "PostgreSQL",
+        "Redis",
+        "Docker"
     ],
     "sameAs": [
         "https://github.com/Usman444793",
