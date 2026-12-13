@@ -1,0 +1,23 @@
+{
+  "name": "Usman Amjad — .NET Full-Stack & AI Engineer",
+  "short_name": "Usman Amjad",
+  "description": "Portfolio of Muhammad Usman Amjad — Full-Stack Software Engineer & AI Builder specializing in .NET, Blazor, Python, Flask, and Machine Learning.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#cdc9c9",
+  "theme_color": "#141517",
+  "icons": [
+    {
+      "src": "web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ]
+}
