@@ -1752,6 +1752,42 @@ body.hero-ready .hero-chip.chip-10 { animation-delay: -5.4s; }
     transition: color .3s ease;
 }
 
+/* Mechanical Rolling Number Odometer */
+.stat-number.odo-active {
+    display: inline-flex;
+    align-items: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.odo-digit {
+    display: inline-block;
+    height: 1.15em;
+    line-height: 1.15em;
+    overflow: hidden;
+    vertical-align: bottom;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
+}
+
+.odo-reel {
+    display: flex;
+    flex-direction: column;
+    transform: translate3d(0, 0, 0);
+    transition: transform 1.45s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: transform;
+}
+
+.odo-cell {
+    display: block;
+    height: 1.15em;
+    line-height: 1.15em;
+    text-align: center;
+}
+
+.is-decoding {
+    font-variant-numeric: tabular-nums;
+}
+
 .stat-label {
     display: block;
     margin-top: 6px;
@@ -1974,26 +2010,179 @@ body.hero-ready .hero-chip.chip-10 { animation-delay: -5.4s; }
 }
 
 .project-group-note {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
     font-size: 12.5px;
     font-weight: 500;
     color: #555;
 }
 
-.project-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 28px;
+/* Dual Interactive 3D Carousels (Live Production Carousel + Repositories Carousel) */
+.carousel-deck {
+    position: relative;
+    width: 100%;
+    outline: none;
+}
+
+.carousel-viewport {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 24px 0 34px;
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 4.5%, #000 95.5%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 4.5%, #000 95.5%, transparent 100%);
+}
+
+.project-container.carousel-track {
+    display: flex;
     align-items: stretch;
+    gap: 30px;
+    will-change: transform;
+    transition: transform 0.56s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.project-container.live-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
+.carousel-track.is-dragging,
+.carousel-track.no-transition {
+    transition: none !important;
 }
 
-.project-container.repo-grid {
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 28px;
+.carousel-deck.is-dragging .carousel-viewport {
+    cursor: grabbing;
+}
+
+.live-grid.carousel-track .project-card {
+    flex: 0 0 min(920px, 84%);
+}
+
+.repo-grid.carousel-track .project-card {
+    flex: 0 0 min(440px, 82%);
+}
+
+.carousel-track .project-card {
+    cursor: grab;
+    transition:
+        transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.38s ease,
+        filter 0.38s ease,
+        background 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.carousel-track .project-card.is-active-slide {
+    opacity: 1;
+    z-index: 4;
+}
+
+.carousel-track .project-card.is-side-slide {
+    opacity: 0.56;
+    filter: saturate(0.82);
+    transform: perspective(1000px) scale(0.92);
+    z-index: 2;
+    cursor: pointer;
+}
+
+.carousel-track .project-card.is-side-slide:hover {
+    opacity: 0.84;
+    transform: perspective(1000px) scale(0.945);
+    background: #d7d4d4;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+}
+
+.carousel-track .project-card.is-side-slide:hover h3 {
+    color: #222;
+}
+
+.carousel-track .project-card.is-side-slide:hover p {
+    color: #555;
+}
+
+.carousel-track .project-card.is-far-slide {
+    opacity: 0.28;
+    transform: perspective(1000px) scale(0.86);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.swipe-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 8px;
+}
+
+.swipe-nav-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(17, 17, 17, 0.32);
+    background: rgba(255, 255, 255, 0.28);
+    color: #16181b;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, opacity 0.25s ease;
+}
+
+.swipe-nav-btn:hover:not(:disabled) {
+    background: linear-gradient(135deg, #25282c 0%, #111215 100%);
+    border-color: #111215;
+    color: #f2ecec;
+    transform: translateY(-2px);
+}
+
+.swipe-nav-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.swipe-meta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 8px 18px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.24);
+    border: 1px solid rgba(17, 17, 17, 0.14);
+}
+
+.swipe-counter {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    color: #1c1d20;
+}
+
+.swipe-dots {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.swipe-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    border: none;
+    padding: 0;
+    background: rgba(17, 17, 17, 0.25);
+    cursor: pointer;
+    transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease;
+}
+
+.swipe-dot:hover {
+    background: rgba(17, 17, 17, 0.55);
+}
+
+.swipe-dot.active {
+    width: 24px;
+    background: #141517;
 }
 
 .project-card {
@@ -2471,11 +2660,39 @@ body.hero-ready .hero-chip.chip-10 { animation-delay: -5.4s; }
     background: rgb(205, 201, 201);
 }
 
-.certificate-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 35px;
-    margin-top: 20px;
+.cert-carousel .carousel-viewport {
+    padding: 24px 6px 36px;
+    -webkit-mask-image: none;
+    mask-image: none;
+}
+
+.certificate-grid.carousel-track {
+    display: flex;
+    align-items: stretch;
+    gap: 28px;
+    margin-top: 0;
+    will-change: transform;
+    transition: transform 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.certificate-grid.carousel-track .certificate-card {
+    flex: 0 0 calc((100% - 56px) / 3);
+    cursor: grab;
+}
+
+.carousel-deck.is-dragging .certificate-grid.carousel-track .certificate-card {
+    cursor: grabbing;
+}
+
+.cert-carousel .certificate-card.is-side-slide {
+    opacity: 0.56;
+    transform: perspective(1000px) scale(0.92);
+}
+
+.cert-carousel .certificate-card.is-far-slide {
+    opacity: 0.28;
+    transform: perspective(1000px) scale(0.86);
+    pointer-events: none;
 }
 
 .certificate-card {
@@ -3080,10 +3297,26 @@ footer {
     transition: transform .35s ease, background .4s ease, box-shadow .4s ease;
 }
 
-.project-card.fade-up.show:hover,
+.project-card.fade-up.show.is-active-slide:hover,
 .skill-card.fade-up.show:hover,
 .certificate-card.fade-up.show:hover {
     transform: perspective(1000px) translateY(-12px) rotateX(0deg) rotateY(0deg);
+}
+
+/* Carousel Side-Slide Depth (Always Takes Priority Over Generic .fade-up.show) */
+.carousel-track .project-card.fade-up.is-side-slide {
+    opacity: 0.56;
+    transform: perspective(1000px) scale(0.92);
+}
+
+.carousel-track .project-card.fade-up.is-side-slide:hover {
+    opacity: 0.84;
+    transform: perspective(1000px) scale(0.945);
+}
+
+.carousel-track .project-card.fade-up.is-far-slide {
+    opacity: 0.28;
+    transform: perspective(1000px) scale(0.86);
 }
 
 .is-tilting {
@@ -3108,6 +3341,90 @@ footer {
     transform: scale(1.015);
     visibility: hidden;
     pointer-events: none;
+}
+
+/* Post-Skeleton Luxury Monochrome Paint Flood Reveal (Upper-Right Corner Wash -> Full Portfolio Unveil) */
+#wipe-curtain {
+    position: fixed;
+    inset: 0;
+    z-index: 10015;
+    pointer-events: none;
+    overflow: hidden;
+    clip-path: circle(155% at 0% 100%);
+    will-change: clip-path;
+}
+
+.paint-flood {
+    position: absolute;
+    inset: 0;
+    clip-path: circle(0% at 100% 0%);
+    will-change: clip-path;
+}
+
+.paint-flood-1 {
+    z-index: 1;
+    background: radial-gradient(
+        circle at 100% 0%,
+        #232526 0%,
+        #141517 48%,
+        #050505 100%
+    );
+}
+
+.paint-flood-2 {
+    z-index: 2;
+    background: radial-gradient(
+        circle at 100% 0%,
+        #d7d4d4 0%,
+        rgb(205, 201, 201) 56%,
+        #b8b3b3 100%
+    );
+}
+
+.paint-flood-3 {
+    z-index: 3;
+    background: radial-gradient(
+        circle at 100% 0%,
+        #232526 0%,
+        #121314 52%,
+        #050505 100%
+    );
+}
+
+/* Phase 1: Lazy, unhurried paint spread starting from upper-right corner (100% 0%) */
+#wipe-curtain.flooding .paint-flood-1 {
+    animation: cornerPaintFlood 1.25s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0ms forwards;
+}
+
+#wipe-curtain.flooding .paint-flood-2 {
+    animation: cornerPaintFlood 1.25s cubic-bezier(0.25, 0.46, 0.45, 0.94) 210ms forwards;
+}
+
+#wipe-curtain.flooding .paint-flood-3 {
+    animation: cornerPaintFlood 1.25s cubic-bezier(0.25, 0.46, 0.45, 0.94) 420ms forwards;
+}
+
+/* Phase 2: Glide lazily away toward bottom-left revealing actual portfolio */
+#wipe-curtain.unveiling {
+    animation: cornerPaintUnveil 1.28s cubic-bezier(0.37, 0, 0.63, 1) forwards;
+}
+
+@keyframes cornerPaintFlood {
+    0% {
+        clip-path: circle(0% at 100% 0%);
+    }
+    100% {
+        clip-path: circle(155% at 100% 0%);
+    }
+}
+
+@keyframes cornerPaintUnveil {
+    0% {
+        clip-path: circle(155% at 0% 100%);
+    }
+    100% {
+        clip-path: circle(0% at 0% 100%);
+    }
 }
 
 .skel-shell {
@@ -3912,17 +4229,18 @@ footer {
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
     }
-    .project-container.live-grid {
-        grid-template-columns: 1fr;
-    }
     .project-card.has-preview {
         grid-template-columns: 1fr;
         gap: 20px;
         padding: 22px;
     }
-    .project-container.repo-grid,
-    .skills-grid,
-    .certificate-grid {
+    .certificate-grid.carousel-track {
+        gap: 22px;
+    }
+    .certificate-grid.carousel-track .certificate-card {
+        flex: 0 0 calc((100% - 22px) / 2);
+    }
+    .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .certificates {
@@ -4101,9 +4419,21 @@ footer {
     .hero-chip.chip-10 { top: 76%; right: 3%; }
     .project-container,
     .project-container.live-grid,
-    .project-container.repo-grid,
-    .skills-grid,
-    .certificate-grid {
+    .carousel-viewport {
+        padding: 18px 0 26px;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+    .project-container.carousel-track,
+    .certificate-grid.carousel-track {
+        gap: 16px;
+    }
+    .live-grid.carousel-track .project-card,
+    .repo-grid.carousel-track .project-card,
+    .certificate-grid.carousel-track .certificate-card {
+        flex: 0 0 88%;
+    }
+    .skills-grid {
         grid-template-columns: 1fr;
     }
     .about-card {
@@ -4292,6 +4622,25 @@ footer {
     .certificate-card h3 {
         font-size: 20px;
     }
+    .swipe-controls {
+        gap: 10px;
+    }
+    .swipe-nav-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 13.5px;
+    }
+    .swipe-meta {
+        padding: 7px 12px;
+        gap: 10px;
+    }
+    .swipe-dot {
+        width: 6px;
+        height: 6px;
+    }
+    .swipe-dot.active {
+        width: 18px;
+    }
 }
 
 /* Reduced Motion Accessibility */
@@ -4307,8 +4656,8 @@ footer {
     .left .hero-cta-group,
     .left .social-icons,
     .hero-chip,
-    .fade-up,
-    .project-card.fade-up,
+    .fade-up:not(.project-card),
+    .project-card.fade-up:not([data-stack-pos]),
     .skill-card.fade-up,
     .certificate-card.fade-up {
         opacity: 1 !important;
@@ -4335,7 +4684,13 @@ footer {
     }
     .project-preview-frame img,
     .cs-modal,
-    .cs-panel {
+    .cs-panel,
+    .odo-reel,
+    .carousel-track,
+    .carousel-track .project-card {
         transition: none !important;
+    }
+    #wipe-curtain {
+        display: none !important;
     }
 }

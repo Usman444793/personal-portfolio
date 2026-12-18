@@ -3,12 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://usman444793.github.io/personal-portfolio/</loc>
-        <lastmod>2026-12-13</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
         <image:image>
             <image:loc>https://usman444793.github.io/personal-portfolio/Usman.webp</image:loc>
-            <image:title>Muhammad Usman Amjad — .NET Full-Stack Engineer &amp; AI Developer</image:title>
+            <image:title>Muhammad Usman Amjad — .NET Full-Stack Developer &amp; Google Gemini AI Engineer</image:title>
         </image:image>
         <image:image>
             <image:loc>https://usman444793.github.io/personal-portfolio/logo.webp</image:loc>
